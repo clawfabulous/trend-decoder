@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend Decoder · 시장 타임라인</title>
+<link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body>
+<main>
+<header>
+  <p class="meta" id="dashboard-date">Trend Decoder · 시장 타임라인</p>
+  <h1>시장의 흐름을 날짜별로 읽기</h1>
+  <p class="headline" id="dashboard-headline">한국과 미국의 주요 지수와 미 국채 금리</p>
+  <p class="guide">서울 거래일 17:00 KST 스냅샷입니다. 미국은 당시 확인 가능한 직전 현지 종가를 사용합니다.</p>
+</header>
+<p id="dashboard-status" role="status">데이터를 불러오는 중입니다.</p>
+<noscript><p>차트와 해설을 보려면 JavaScript가 필요합니다.</p></noscript>
+<div id="dashboard-body" hidden>
+<section class="panel" aria-labelledby="summary-title">
+  <h2 id="summary-title">시장 요약</h2>
+  <p class="guide">직전·5거래일 전·한 달 전 서울 스냅샷과 비교합니다.</p>
+  <div class="scroll" tabindex="0" aria-label="기간별 지표 비교표">
+    <table>
+      <thead><tr><th scope="col">지표</th><th scope="col">최근 값</th><th scope="col">1일</th><th scope="col">1주</th><th scope="col">1개월</th></tr></thead>
+      <tbody id="summary-rows"></tbody>
+    </table>
+  </div>
+</section>
+<section class="panel" aria-labelledby="chart-title">
+  <h2 id="chart-title">지표별 추세 비교</h2>
+  <p class="guide" id="chart-guide">세로축은 실제 지수와 금리(%)입니다. 각 지표의 눈금은 선택 기간의 범위에 맞춰 조정합니다. 차트 위에서 같은 날짜의 값을 비교하고, 이벤트를 누르면 설명과 출처가 열립니다.</p>
+  <div class="chart-tools">
+    <fieldset class="series-tools" aria-label="표시 지표">
+      <label style="--series:#175a9a"><input type="checkbox" data-chart-series="sp" checked> S&amp;P 500</label>
+      <label style="--series:#7a42a2"><input type="checkbox" data-chart-series="nasdaq" checked> 나스닥</label>
+      <label style="--series:#06715e"><input type="checkbox" data-chart-series="kospi" checked> 코스피</label>
+      <label style="--series:#9b382e"><input type="checkbox" data-chart-series="kosdaq" checked> 코스닥</label>
+      <label style="--series:#805410"><input type="checkbox" data-chart-series="yield10" checked> 미 10년물</label>
+    </fieldset>
+  </div>
+  <div class="chart-tools" role="group" aria-label="차트 표시 방식">
+    <button type="button" data-layout="separate" aria-pressed="true">지표별 보기</button>
+    <button type="button" data-layout="overlay" aria-pressed="false">주가지수 겹쳐 보기</button>
+  </div>
+  <div class="chart-tools" aria-label="조회 기간">
+    <div class="range-presets" role="group" aria-label="빠른 기간 선택">
+      <button type="button" data-window="week" aria-pressed="false">1주</button>
+      <button type="button" data-window="1" aria-pressed="false">1개월</button>
+      <button type="button" data-window="3" aria-pressed="false">3개월</button>
+      <button type="button" data-window="6" aria-pressed="false">6개월</button>
+      <button type="button" data-window="12" aria-pressed="true">1년</button>
+    </div>
+    <div class="range-dates">
+      <label>시작일 <input type="date" id="chart-start" required></label>
+      <label>종료일 <input type="date" id="chart-end" required></label>
+    </div>
+  </div>
+  <p class="chart-window" id="chart-window" aria-live="polite"></p>
+  <p class="navigator-caption" id="navigator-caption">1년 탐색 슬라이더</p>
+  <div id="range-navigator" aria-label="1년 범위 탐색 슬라이더" aria-describedby="navigator-caption" role="img"></div>
+  <div class="chart-axis" id="chart-axis" role="group" aria-label="시간축의 주요 이벤트">
+    <div class="event-track" aria-hidden="true"></div>
+    <div id="event-markers"></div>
+  </div>
+  <details id="chart-event-list"><summary id="event-count">기간 내 주요 이벤트</summary><div class="event-list" id="event-list"></div></details>
+  <div class="event-detail" id="event-detail" aria-live="polite" hidden></div>
+  <p class="guide" id="overlay-guide" hidden>겹쳐 보기에서는 선과 같은 색의 세로축에서 해당 지수 값을 읽으세요.</p>
+  <div class="chart-surface" id="market-surface">
+    <div id="market-chart" tabindex="0" role="img" aria-label="시장 지표 차트. 좌우 방향키로 날짜를 선택할 수 있습니다." aria-describedby="chart-guide chart-selection"></div>
+  </div>
+  <p class="guide" id="plot-empty" hidden>선택한 기간에 거래일 관측값이 없습니다.</p>
+  <p class="chart-readout" id="chart-selection" aria-live="polite"></p>
+  <p id="chart-empty" hidden>비교할 지표를 하나 이상 선택하세요.</p>
+  <details id="chart-source">
+    <summary>그래프 원자료와 출처</summary>
+    <div class="scroll" tabindex="0" aria-label="그래프 원자료 표">
+      <table>
+        <thead><tr><th scope="col">서울 날짜</th><th scope="col">미 주식 거래일</th><th scope="col">미 국채 관측일</th><th scope="col">S&amp;P 500</th><th scope="col">나스닥</th><th scope="col">코스피</th><th scope="col">코스닥</th><th scope="col">미 10년물</th></tr></thead>
+        <tbody id="chart-source-rows"></tbody>
+      </table>
+    </div>
+    <p>국내 지수는 서울 당일 종가, 미국은 이전 현지 거래일 데이터입니다. 휴장일에는 직전 미국 값이 이어질 수 있습니다.</p>
+    <p id="market-sources"></p>
+  </details>
+</section>
+<section class="panel" aria-labelledby="timeline-title">
+  <h2 id="timeline-title">거래일별 해설</h2>
+  <p class="guide">차트에서 날짜를 선택하거나 최근 거래일 중 하나를 누르세요.</p>
+  <div id="timeline-dates" class="chart-tools" role="group" aria-label="최근 거래일"></div>
+  <article id="day-note" class="note" aria-live="polite"></article>
+</section>
+</div>
+<footer>시세는 과거 시장 관측값입니다. 각 이벤트와 해설에서 출처를 확인할 수 있습니다.</footer>
+</main>
+<script src="assets/echarts.min.js" defer></script>
+<script src="assets/dashboard.js" defer></script>
+</body>
+</html>

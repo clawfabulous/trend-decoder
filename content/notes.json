@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "notes": [
+    {
+      "date": "2026-12-17",
+      "title": "한미 증시 동반 상승",
+      "fact": "미국 16일 S&P 500은 1.17%, 나스닥은 1.48% 상승했습니다. 코스피는 17일 2.26% 올랐습니다.",
+      "interpretation": "양국 지수의 반등이 나란히 관찰됐습니다. 두 시장의 마감 시각이 달라 같은 시각의 움직임으로 볼 수는 없습니다.",
+      "follow_up": "한국 반등에 외국인 수급이 동참했는지, 미국 금리 상승에도 기술주 반등이 이어지는지 확인합니다.",
+      "sources": [
+        {
+          "url": "https://www.newser.com/article/06c2cab741b294aee574c10ebe5e6073/how-major-us-stock-indexes-fared-wednesday-12162026.html",
+          "label": "미국 12/16 AP"
+        },
+        {
+          "url": "https://stock.naver.com/domestic/index/KOSPI/price",
+          "label": "코스피"
+        }
+      ],
+      "kind": "curated"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "미국 기술주 반등과 금리 상승",
+      "fact": "미국 17일 정규장에서 나스닥이 4.14% 올랐고, 미 10년물 수익률도 4.99%로 상승했습니다. Micron 실적은 미국 주식 정규장 마감 뒤 발표됐습니다.",
+      "interpretation": "주식과 금리가 함께 올랐습니다. 실적 기대가 할인율 부담과 동시에 움직인 날로 읽을 수 있습니다.",
+      "follow_up": "미국 다음 완료장에서 반등이 이어지는지, 장후 실적이 주가와 수급에 어떻게 반영되는지 확인합니다.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab",
+          "label": "AP 시장·금리"
+        },
+        {
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+          "label": "Micron 실적"
+        },
+        {
+          "url": "https://stock.naver.com/domestic/index/KOSPI/price",
+          "label": "코스피"
+        }
+      ],
+      "kind": "curated"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "국내 지수 반등과 수출 잠정치",
+      "fact": "코스피는 2.72% 상승했습니다. 같은 날 관세청이 발표한 12월 1~20일 잠정 총수출은 전년 같은 기간보다 83.5% 늘었습니다.",
+      "interpretation": "수출은 기업 매출의 배경이 되고, 지수는 여러 뉴스와 매매가 반영된 결과입니다. 수출액은 명목 달러 기준이어서 물량과 가격의 영향을 따로 확인해야 합니다.",
+      "follow_up": "반도체 밖에서도 상승 종목이 늘고 외국인 수급이 개선되는지 살핍니다.",
+      "sources": [
+        {
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794646",
+          "label": "관세청 잠정 수출"
+        },
+        {
+          "url": "https://stock.naver.com/domestic/index/KOSPI/price",
+          "label": "코스피"
+        },
+        {
+          "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+          "label": "미국 12/18 지수"
+        },
+        {
+          "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7",
+          "label": "미국 12/18 금리"
+        }
+      ],
+      "kind": "curated"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "미국 상승과 한국 조정",
+      "fact": "미국 21일 S&P 500은 0.66% 올랐고 코스피는 22일 2.21% 내렸습니다. 코스피는 15일 종가를 웃돌았습니다.",
+      "interpretation": "미국 지수 강세가 한국 장 전체로 같은 방향으로 이어지지 않은 사례입니다. 정책 뉴스의 영향은 관련 업종과 외국인 수급을 함께 봐야 가늠할 수 있습니다.",
+      "follow_up": "한국 반도체의 상대 수익률과 외국인 5거래일 누적 순매수, 미국 23일 PCE 이후 금리 반응을 비교합니다.",
+      "sources": [
+        {
+          "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/",
+          "label": "미국 12/21 지수"
+        },
+        {
+          "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2",
+          "label": "미국 12/21 금리"
+        },
+        {
+          "url": "https://stock.naver.com/domestic/index/KOSPI/price",
+          "label": "코스피"
+        },
+        {
+          "url": "https://www.bea.gov/news/schedule/full",
+          "label": "BEA 일정"
+        }
+      ],
+      "kind": "curated"
+    }
+  ]
+}

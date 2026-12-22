@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "events": [
+    {
+      "date": "2026-01-29",
+      "title": "연준 동결",
+      "description": "미 연준이 기준금리를 3.50~3.75%로 동결했습니다. 서울 04:00 발표.",
+      "source": "연준",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-03-04",
+      "title": "국내 거래 중단",
+      "description": "급락으로 코스피와 코스닥에 서킷브레이커가 발동해 거래가 일시 중단됐습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20260304087000008",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-06-18",
+      "title": "연준 동결",
+      "description": "미 연준이 기준금리를 3.50~3.75%로 유지했습니다. 서울 03:00 발표.",
+      "source": "연준",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-08-27",
+      "title": "한은 금리 인상",
+      "description": "한국은행이 기준금리를 2.75%에서 3.00%로 인상했습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11064191&programType=newsData",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-09-17",
+      "title": "연준 금리 인상",
+      "description": "미 연준이 기준금리를 0.25%p 올려 3.75~4.00%로 조정했습니다. 서울 03:00 발표.",
+      "source": "연준",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "연준 동결",
+      "description": "미 연준이 기준금리를 3.75~4.00%로 유지했습니다. 서울 03:00 발표.",
+      "source": "연준",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "한은 금리 인상",
+      "description": "한국은행이 기준금리를 3.00%에서 3.25%로 인상했습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11067084&programType=newsData",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "연준 금리 인상",
+      "description": "미 연준이 기준금리를 0.25%p 올려 4.00~4.25%로 조정했습니다. 서울 04:00 발표.",
+      "source": "연준",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Micron 실적",
+      "description": "Micron이 미국 정규장 마감 직후 분기 실적을 공개했습니다. 서울 06:01 발표.",
+      "source": "Micron IR",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "kind": "curated"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "한국 수출 잠정치",
+      "description": "관세청의 12월 1~20일 잠정 수출액은 전년 같은 기간보다 83.5% 증가했습니다.",
+      "source": "관세청",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794646",
+      "kind": "curated"
+    }
+  ]
+}
