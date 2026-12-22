@@ -1,4 +1,6 @@
 async function loadDataset(name) {
+  const inline = document.getElementById("inline-" + name);
+  if (inline) return JSON.parse(inline.textContent);
   const response = await fetch("data/" + name + ".json", {cache: "no-store"});
   if (!response.ok) throw new Error(name + ".json · HTTP " + response.status);
   return response.json();
@@ -44,16 +46,29 @@ function startDashboard(market, eventData, noteData) {
   const observations = market.observations.map(row => ({...row, day: dayNumber(row.date)}));
   const marketEvents = eventData.events.map(event => ({...event, day: dayNumber(event.date)}));
   const noteByDate = new Map(noteData.notes.map(note => [note.date, note]));
-  const dateButtons = observations.slice(-5).reverse().map(row => {
-    const button = makeNode("button", shortDay(row.date));
-    button.type = "button";
-    button.className = "date";
-    button.dataset.target = row.date;
-    button.setAttribute("aria-controls", "day-note");
-    return button;
-  });
-  byId("timeline-dates").replaceChildren(...dateButtons);
+
+  const reportDate = byId("report-date");
+  const reports = [...noteData.notes].reverse();
+  reportDate.replaceChildren(...reports.map(note => {
+    const option = makeNode("option", note.date + " · " + note.title);
+    option.value = note.date;
+    return option;
+  }));
+  const availableKeys = seriesKeys.filter(key => observations.some(row => Number.isFinite(row[key])));
+  const publicChart = market.provider === "treasury";
   const seriesInputs = [...document.querySelectorAll("[data-chart-series]")];
+  for (const input of seriesInputs) {
+    const show = availableKeys.includes(input.dataset.chartSeries);
+    input.checked = show;
+    input.closest("label").hidden = !show;
+  }
+  byId("chart-layout-tools").hidden = availableKeys.filter(key => key !== "yield10").length < 2;
+  if (publicChart) {
+    byId("chart-title").textContent = "미 국채 10년물 · 최근 1년";
+    byId("chart-guide").textContent = "미 재무부가 공개한 10년 만기 수익률입니다. 미국 관측일의 다음 서울 날짜에 표시합니다.";
+  } else {
+    byId("chart-source-description").textContent = "한국 거래일에 국내 종가와 서울 기준으로 확인할 수 있었던 직전 미국 종가를 놓았습니다.";
+  }
   const presets = [...document.querySelectorAll("[data-window]")];
   const start = byId("chart-start");
   const end = byId("chart-end");
@@ -72,7 +87,7 @@ function startDashboard(market, eventData, noteData) {
   let windowStart = dayNumber(firstDate);
   let windowEnd = dayNumber(lastDate);
   let visibleDays = [];
-  let selectedDate = lastDate;
+  let selectedDate = reports[0]?.date ?? lastDate;
   let eventSelection = [];
   let bases = {};
 
@@ -124,9 +139,9 @@ function startDashboard(market, eventData, noteData) {
   function selectDate(date, events = windowEvents.filter(event => event.date === date)) {
     selectedDate = date;
     eventSelection = events;
-    for (const button of dateButtons) {
-      button.setAttribute("aria-pressed", String(button.dataset.target === date));
-    }
+
+    if (noteByDate.has(date)) reportDate.value = date;
+    else reportDate.selectedIndex = -1;
     renderDayNote(date);
     const detail = byId("event-detail");
     detail.hidden = events.length === 0;
@@ -146,9 +161,20 @@ function startDashboard(market, eventData, noteData) {
   }
 
   function renderSourceTable() {
+    const showUs = availableKeys.includes("sp") || availableKeys.includes("nasdaq");
+    const showRate = availableKeys.includes("yield10");
+    const header = document.createElement("tr");
+    const columns = ["서울 날짜", ...(showUs ? ["미 주식 거래일"] : []),
+      ...(showRate ? ["미 국채 관측일"] : []), ...availableKeys.map(key => seriesInfo[key].label)];
+    for (const label of columns) {
+      const cell = makeNode("th", label);
+      cell.scope = "col";
+      header.append(cell);
+    }
+    byId("chart-source-heading").replaceChildren(header);
     byId("chart-source-rows").replaceChildren(...[...rows].reverse().map(row => {
       const tr = document.createElement("tr");
-      const entries = [row.date, row.us, row.treasury, ...seriesKeys.map(key => row[key] == null
+      const entries = [row.date, ...(showUs ? [row.us] : []), ...(showRate ? [row.treasury] : []), ...availableKeys.map(key => row[key] == null
         ? "—" : shortNumber.format(row[key]) + (key === "yield10" ? "%" : ""))];
       entries.forEach((value, index) => {
         const cell = makeNode(index === 0 ? "th" : "td", value ?? "—");
@@ -440,7 +466,7 @@ function startDashboard(market, eventData, noteData) {
 
   function renderNavigator() {
     const active = activeSeries();
-    const key = active[0] ?? "kospi";
+    const key = active[0] ?? availableKeys[0] ?? "yield10";
     byId("navigator-caption").textContent = "1년 범위 조절 · 손잡이를 드래그하세요 · 배경 " + seriesInfo[key].label;
     if (!navigator) {
       navigator = echarts.init(byId("range-navigator"));
@@ -515,12 +541,8 @@ function startDashboard(market, eventData, noteData) {
     }
     updateRange();
   });
-  for (const button of dateButtons) button.addEventListener("click", () => {
-    const date = button.dataset.target;
-    if (dayNumber(date) < windowStart || dayNumber(date) > windowEnd) setPreset("1");
-    selectDate(date);
-  });
 
+  reportDate.addEventListener("change", () => selectDate(reportDate.value));
   const layoutButtons = [...document.querySelectorAll("[data-layout]")];
   for (const button of layoutButtons) {
     button.addEventListener("click", () => {
@@ -563,7 +585,8 @@ function startDashboard(market, eventData, noteData) {
       element.replaceChildren(makeNode("p", date + " · 등록된 거래일 해설이 없습니다."));
       return;
     }
-    const label = note.kind === "curated" ? "편집 해설" : "수치 기반 자동 해설";
+    const label = note.kind === "researched" ? "미국 " + note.us_session + " · 한국 " + note.kr_session
+      : "편집 해설";
     const heading = makeNode("h3", date + " · " + note.title);
     const list = makeNode("ul", "");
     for (const [role, content] of [["사실", note.fact], ["해석", note.interpretation], ["다음 확인", note.follow_up]]) {
@@ -584,14 +607,14 @@ function startDashboard(market, eventData, noteData) {
     const latest = observations.at(-1);
     const month = shiftedMonths(latest.date, 1);
     const previous = [observations.at(-2), observations.at(-6), observations.findLast(row => row.date <= month)];
-    const elements = seriesKeys.map(key => {
+    const elements = availableKeys.map(key => {
       const tr = document.createElement("tr");
       const header = makeNode("th", seriesInfo[key].label);
       header.scope = "row";
       tr.append(header, makeNode("td", formatActual(key, latest[key])));
       for (const row of previous) {
         const base = row?.[key];
-        const change = !base ? null : key === "yield10"
+        const change = !base || latest[key] == null ? null : key === "yield10"
           ? Math.round((latest[key] - base) * 100)
           : Number(((latest[key] / base - 1) * 100).toFixed(2));
         const td = makeNode("td", change == null ? "—" : signed(change) + (key === "yield10" ? "bp" : "%"));
@@ -602,14 +625,16 @@ function startDashboard(market, eventData, noteData) {
       return tr;
     });
     byId("summary-rows").replaceChildren(...elements);
-    byId("dashboard-date").textContent = "Trend Decoder · " + latest.date + " KST";
-    byId("dashboard-headline").textContent = noteByDate.get(latest.date)?.title ?? "한국과 미국 주요 지수 · 미 국채 금리";
+    byId("dashboard-date").textContent = "Trend Decoder · " + (reports[0]?.date ?? latest.date) + " KST" + (publicChart ? "" : " · 로컬용");
+    byId("dashboard-headline").textContent = reports[0]?.title ?? "한국과 미국 주요 지수 · 미 국채 금리";
     appendSources(byId("market-sources"), market.sources);
   }
 
   renderSummary();
 
   setPreset("12");
+  const requestedReport = new URLSearchParams(location.search).get("date");
+  if (noteByDate.has(requestedReport)) selectDate(requestedReport);
   renderNavigator();
   if (typeof ResizeObserver === "function") {
     const resize = new ResizeObserver(() => {

@@ -2,12 +2,116 @@
   "schema": 1,
   "events": [
     {
+      "date": "2024-08-22",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10086571&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2024-10-11",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10087410&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10088270&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-01-16",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10089267&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-02-25",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10089951&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-04-17",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10090937&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-05-29",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10091639&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-07-10",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10092419&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-08-28",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10093242&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-10-23",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10094132&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2025-11-27",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10094808&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2026-01-15",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10095711&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
       "date": "2026-01-29",
       "title": "연준 동결",
       "description": "미 연준이 기준금리를 3.50~3.75%로 동결했습니다. 서울 04:00 발표.",
       "source": "연준",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
       "kind": "curated"
+    },
+    {
+      "date": "2026-02-26",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10096670&programType=newsData",
+      "kind": "official_feed"
     },
     {
       "date": "2026-03-04",
@@ -18,12 +122,44 @@
       "kind": "curated"
     },
     {
+      "date": "2026-04-10",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10097452&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2026-05-28",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=10098188&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
       "date": "2026-06-18",
       "title": "연준 동결",
       "description": "미 연준이 기준금리를 3.50~3.75%로 유지했습니다. 서울 03:00 발표.",
       "source": "연준",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
       "kind": "curated"
+    },
+    {
+      "date": "2026-07-16",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11062942&programType=newsData",
+      "kind": "official_feed"
+    },
+    {
+      "date": "2026-07-30",
+      "title": "미 연준 FOMC 결정",
+      "description": "미 연준이 FOMC 정책 결정문을 공개했습니다. 목표금리 범위와 투표 결과는 원문에서 확인할 수 있습니다.",
+      "source": "미 연준",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+      "kind": "official_feed"
     },
     {
       "date": "2026-08-27",
@@ -40,6 +176,14 @@
       "source": "연준",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
       "kind": "curated"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "한국은행 기준금리 결정",
+      "description": "한국은행 금융통화위원회의 통화정책방향 결정문입니다. 기준금리 결정과 판단 근거는 원문에서 확인할 수 있습니다.",
+      "source": "한국은행",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11065823&programType=newsData",
+      "kind": "official_feed"
     },
     {
       "date": "2026-10-29",

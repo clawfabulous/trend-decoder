@@ -60,3 +60,4 @@ footer{font-size:.87rem;color:var(--muted)}
 #dashboard-status[data-error="true"]{background:#fff1ec;color:#812a20}
 #timeline-table .date{white-space:nowrap}
 .note-meta{color:var(--muted);font-size:.86rem}
+#report-date{font:inherit;border:1px solid #abc3bc;border-radius:7px;background:#fff;color:var(--ink);padding:4px 6px;max-width:min(100%,34rem)}

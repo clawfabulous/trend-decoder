@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "us_session": "2026-12-21",
+  "kr_session": "2026-12-22",
+  "title": "미국 증시 반등 지속, 한국 증시는 반도체 대형주와 함께 하락",
+  "interpretation": "미국에서는 S&P 500이 약 0.7%, 나스닥 종합이 약 0.5% 올랐습니다. 다음 서울 거래일에 코스피는 2.21%, 코스닥은 1.97% 내렸습니다. 국내 대형 반도체주 약세와 외국인 순매도가 함께 나타났습니다. 미국 기술주 반등이 한국 장까지 같은 방향으로 이어지지 않은 사례입니다.",
+  "follow_up": "다음 서울 거래일에 국내 반도체 대형주의 흐름이 지수 전체로 번지는지, 외국인 순매도와 미 국채 10년물 움직임이 이어지는지 비교합니다.",
+  "sources": [
+    {
+      "market": "US",
+      "label": "AP · 미국 12월 21일 마감",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-716b4025c51d5d07e58a6dbe9dd2dd18"
+    },
+    {
+      "market": "KR",
+      "label": "CBS 노컷뉴스 · 한국 12월 22일 마감",
+      "url": "https://www.nocutnews.co.kr/news/6625684"
+    },
+    {
+      "market": "KR",
+      "label": "미래에셋증권 리서치 · 한국 시장 요약",
+      "url": "https://securities.miraeasset.com/bbs/download/2149149.pdf?attachmentId=2149149#page=2"
+    }
+  ],
+  "fact": "미국 2026-12-21 정규장 종가는 S&P 500 7,349.16, 나스닥 종합 25,017.28였습니다. 한국 2026-12-22 정규장 종가는 코스피 5,173.41, 코스닥 744.27였습니다.",
+  "kind": "researched"
+}

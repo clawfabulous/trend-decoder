@@ -3,3 +3,4 @@ __pycache__/
 *.json.tmp
 .env
 site/data/
+private/

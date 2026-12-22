@@ -33,21 +33,15 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Refresh and validate the public JSON
-        env:
-          EODHD_API_TOKEN: ${{ secrets.EODHD_API_TOKEN }}
-          EODHD_SP: ${{ vars.EODHD_SP }}
-          EODHD_NASDAQ: ${{ vars.EODHD_NASDAQ }}
-          EODHD_KOSPI: ${{ vars.EODHD_KOSPI }}
-          EODHD_KOSDAQ: ${{ vars.EODHD_KOSDAQ }}
+      - name: Verify reports and fill official chart gaps
         run: |
-          python scripts/refresh.py
+          python scripts/refresh.py --refresh
           python scripts/refresh.py --validate
-      - name: Save new policy releases
+      - name: Save new Treasury observations and policy releases
         run: |
-          git add -- content/events.json
+          git add -- content/events.json content/treasury-history.json
           if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Archive new central bank policy releases"
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Fill gaps in official Treasury and policy archives"
             git push origin HEAD
           fi
       - name: Upload static site
