@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-23",
+  "us_session": "2026-12-22",
+  "kr_session": "2026-12-22",
+  "title": "한미 주가지수 하락, 반도체주 약세에 뉴욕 4거래일 상승세 종료",
+  "interpretation": "한국 정규장에서 코스피는 2.21%, 코스닥은 1.97% 내렸습니다. 한국장 마감 뒤 열린 미국 정규장에서는 S&P 500이 약 0.4%, 나스닥 종합이 약 1.1% 하락했습니다. S&P 500 구성 종목은 오른 쪽이 더 많았지만, 엔비디아를 포함한 대형 반도체주가 약해 지수를 끌어내렸습니다. 국내에서는 대형 반도체주 약세와 외국인 순매도가 함께 나타났습니다.",
+  "follow_up": "23일 서울장에서 반도체주 낙폭과 외국인 수급을 비교합니다. 한국시간 22시 30분에는 미국 11월 개인소비지출(PCE) 물가 발표가 예정돼 있어, 발표 뒤 미 국채 10년물의 움직임을 확인합니다.",
+  "sources": [
+    {
+      "market": "US",
+      "label": "AP · 미국 12월 22일 정규장 종가",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-81b7338f9b46570a9ce82b7cd2427304"
+    },
+    {
+      "market": "US",
+      "label": "AP · 미국 반도체주와 시장 흐름",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b"
+    },
+    {
+      "market": "KR",
+      "label": "CBS 노컷뉴스 · 한국 12월 22일 정규장 마감",
+      "url": "https://www.nocutnews.co.kr/news/6625684"
+    },
+    {
+      "market": "US",
+      "label": "미 경제분석국 · PCE 발표 일정",
+      "url": "https://www.bea.gov/news/schedule/full"
+    }
+  ],
+  "fact": "미국 2026-12-22 정규장 종가는 S&P 500 7,318.07, 나스닥 종합 24,745.98였습니다. 한국 2026-12-22 정규장 종가는 코스피 5,173.41, 코스닥 744.27였습니다.",
+  "kind": "researched"
+}
