@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-24",
+  "us_session": "2026-12-23",
+  "kr_session": "2026-12-23",
+  "title": "뉴욕 증시 반등, 서울은 코스피 상승과 코스닥 하락",
+  "interpretation": "미국은 전날 약세였던 대형 반도체주가 회복되며 S&P 500이 약 0.8%, 나스닥 종합이 약 1.1% 올랐습니다. 한국에서는 기관 순매수 속에 코스피가 0.97% 반등했고 코스닥은 0.50% 밀렸습니다. 국내 지수의 엇갈린 방향은 코스피 반등이 코스닥까지 번지지 않았음을 보여줍니다. 미국 11월 개인소비지출(PCE) 물가는 전년 동월 대비 3.8%, 식품과 에너지를 뺀 근원 물가는 3.4% 올랐습니다.",
+  "follow_up": "24일 서울장에서 코스닥이 반등에 합류하는지 살핍니다. 뉴욕증권거래소는 24일 현지 오후 1시(한국시간 25일 오전 3시)에 조기 마감하므로, 전날과 거래시간 차이를 감안해 거래량을 비교합니다.",
+  "sources": [
+    {
+      "market": "US",
+      "label": "AP · 미국 12월 23일 정규장 종가",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e391baec6e3ee0bff2bbeaaaa1f896dd"
+    },
+    {
+      "market": "KR",
+      "label": "스탠딩아웃 · 한국 12월 23일 정규장 마감",
+      "url": "https://www.standingout.kr/news/articleView.html?idxno=2242"
+    },
+    {
+      "market": "US",
+      "label": "미 경제분석국 · 11월 PCE 발표",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "market": "US",
+      "label": "뉴욕증권거래소 · 12월 24일 조기 마감 일정",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    }
+  ],
+  "fact": "미국 2026-12-23 정규장 종가는 S&P 500 7,378.44, 나스닥 종합 25,028.96였습니다. 한국 2026-12-23 정규장 종가는 코스피 5,223.44, 코스닥 740.53였습니다.",
+  "kind": "researched"
+}
