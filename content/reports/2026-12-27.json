@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-27",
+  "us_session": "2026-12-24",
+  "kr_session": "2026-12-24",
+  "title": "주간 결산, 미국 두 지수 상승·국내 두 지수 엇갈림",
+  "interpretation": "성탄절 휴장과 주말로 한미 증시의 최신 종가는 모두 24일 값입니다. 성탄절로 거래일이 짧았던 주에 S&P 500은 약 1.8%, 나스닥 종합은 약 1.2% 올랐습니다. 국내는 18일 종가와 비교해 코스피가 1.86% 상승했고 코스닥은 1.30% 하락했습니다. 코스피와 코스닥의 주간 수익률 격차는 약 3.16%포인트였습니다.",
+  "follow_up": "28일 거래 재개 후 코스피·코스닥의 수익률 격차가 좁혀지는지와 거래대금이 함께 늘어나는지 살핍니다. 한국거래소의 올해 마지막 거래일은 30일이며 31일은 휴장합니다.",
+  "sources": [
+    {
+      "market": "US",
+      "label": "AP 통신 · 12월 24일 미국 종가와 주간 등락",
+      "url": "https://www.newser.com/article/dcbd87ad2f33878336d558458af1d023/how-major-us-stock-indexes-fared-thursday-12242026.html"
+    },
+    {
+      "market": "KR",
+      "label": "연합뉴스 · 12월 24일 한국 종가",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261224123251008"
+    },
+    {
+      "market": "KR",
+      "label": "한양경제 · 주간 비교 기준인 12월 18일 한국 종가",
+      "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80257"
+    },
+    {
+      "market": "KR",
+      "label": "하나은행 · 성탄절 휴장 달력",
+      "url": "https://biz.hanabank.com/cont/download/file/202612_FX_Market_Monthly_Letter.pdf#page=8"
+    },
+    {
+      "market": "KR",
+      "label": "한국거래소 · 연말 시장 운영 일정",
+      "url": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
+    }
+  ],
+  "fact": "미국 2026-12-24 정규장 종가는 S&P 500 7,430.93, 나스닥 종합 25,187.15였습니다. 한국 2026-12-24 정규장 종가는 코스피 5,246.43, 코스닥 737.23였습니다.",
+  "kind": "researched"
+}
