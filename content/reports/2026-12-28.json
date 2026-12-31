@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28",
+  "us_session": "2026-12-24",
+  "kr_session": "2026-12-24",
+  "title": "연휴 뒤 개장 전 점검, 코스닥과 거래대금이 관건",
+  "interpretation": "월요일 서울 개장 전 기준으로 한미 증시의 최신 종가는 성탄절 휴장 전인 24일 값입니다. 미국은 단축 거래에서 S&P 500이 약 0.7%, 나스닥 종합이 약 0.6% 올랐습니다. 한국에선 코스피가 0.44% 올랐고 코스닥은 0.45% 내렸습니다. 당시 유가증권시장의 거래대금은 12월 일평균을 밑돌았습니다.",
+  "follow_up": "28일 개장 뒤에는 코스닥의 반등 여부와 유가증권시장 거래대금이 평소 수준을 회복하는지 살핍니다. 한국거래소의 2026년 최종 거래일은 30일입니다.",
+  "sources": [
+    {
+      "market": "US",
+      "label": "AP 통신 · 미국 12월 24일 조기 마감 종가",
+      "url": "https://www.newser.com/article/dcbd87ad2f33878336d558458af1d023/how-major-us-stock-indexes-fared-thursday-12242026.html"
+    },
+    {
+      "market": "KR",
+      "label": "연합뉴스 · 한국 12월 24일 종가와 거래대금",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261224123251008"
+    },
+    {
+      "market": "KR",
+      "label": "하나은행 · 성탄절 휴장 달력",
+      "url": "https://biz.hanabank.com/cont/download/file/202612_FX_Market_Monthly_Letter.pdf#page=8"
+    },
+    {
+      "market": "KR",
+      "label": "한국거래소 · 연말 휴장과 연초 개장 일정",
+      "url": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
+    }
+  ],
+  "fact": "미국 2026-12-24 정규장 종가는 S&P 500 7,430.93, 나스닥 종합 25,187.15였습니다. 한국 2026-12-24 정규장 종가는 코스피 5,246.43, 코스닥 737.23였습니다.",
+  "kind": "researched"
+}
